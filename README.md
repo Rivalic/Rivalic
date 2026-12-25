@@ -43,18 +43,6 @@ I'm **Ayan (@Rivalic)**, a cybersecurity learner and software enthusiast. I enjo
 
 A native iOS keyboard with local typing assistance, optional self-hosted AI rewriting in six modes, and a proposal preview before editing. The [development beta release](https://github.com/Rivalic/ios-ai-keyboard/releases/tag/v1.1.0-beta.2) includes an audited device IPA that requires re-signing.
 
-### [Password Strength Analyser](https://github.com/Rivalic/password-strength-analyser)
-
-**Python  Streamlit  Plotly**
-
-An educational password-strength dashboard that examines length, character diversity and estimated entropy, with common-password checks and a visual meter. Intended for learning with example passwords, not a guarantee of password security.
-
-### [Research Methodology Quiz](https://github.com/Rivalic/research-methodology-quiz)
-
-**HTML  CSS  JavaScript**
-
-An interactive study tool with question filters, instant feedback and browser-local progress. Designed to make practice more organized and accessible.
-
 ---
 
 ## How I work
