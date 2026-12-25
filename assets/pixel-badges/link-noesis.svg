@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 32" width="186" height="32" role="img" aria-labelledby="title">
-<title id="title">NOESIS  /  LEARNING</title>
-<path d="M4 0H182V2H184V4H186V28H184V30H182V32H4V30H2V28H0V4H2V2H4Z" fill="#141217"/>
-<path d="M4 1H182V3H183V5H185V27H183V29H182V31H4V29H3V27H1V5H3V3H4Z" fill="none" stroke="#51454e" stroke-width="1"/>
-<path d="M7 6H26V8H28V24H26V26H7V24H5V8H7Z" fill="#b5a6e0" fill-opacity=".18" stroke="#b5a6e0" stroke-width="1" shape-rendering="crispEdges"/>
-<text x="16.5" y="20" text-anchor="middle" fill="#b5a6e0" font-family="Consolas,monospace" font-size="11" font-weight="700">02</text>
-<text x="35" y="20.3" fill="#ede7eb" font-family="Arial,sans-serif" font-size="12.6" font-weight="600">NOESIS  /  LEARNING</text>
-<path d="M177 5H181V9" fill="none" stroke="#b5a6e0" opacity=".55" shape-rendering="crispEdges"/>
-</svg>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 32" width="158" height="32" role="img" aria-labelledby="title">
-<title id="title">iOS AI KEYBOARD</title>
-<path d="M4 0H154V2H156V4H158V28H156V30H154V32H4V30H2V28H0V4H2V2H4Z" fill="#141217"/>
-<path d="M4 1H154V3H155V5H157V27H155V29H154V31H4V29H3V27H1V5H3V3H4Z" fill="none" stroke="#51454e" stroke-width="1"/>
-<path d="M7 6H26V8H28V24H26V26H7V24H5V8H7Z" fill="#e78c9e" fill-opacity=".18" stroke="#e78c9e" stroke-width="1" shape-rendering="crispEdges"/>
-<text x="16.5" y="20" text-anchor="middle" fill="#e78c9e" font-family="Consolas,monospace" font-size="11" font-weight="700">03</text>
-<text x="35" y="20.3" fill="#ede7eb" font-family="Arial,sans-serif" font-size="12.6" font-weight="600">iOS AI KEYBOARD</text>
-<path d="M149 5H153V9" fill="none" stroke="#e78c9e" opacity=".55" shape-rendering="crispEdges"/>
-</svg>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 32" width="136" height="32" role="img" aria-labelledby="title">
-<title id="title">Tailwind CSS</title>
-<path d="M4 0H132V2H134V4H136V28H134V30H132V32H4V30H2V28H0V4H2V2H4Z" fill="#141217"/>
-<path d="M4 1H132V3H133V5H135V27H133V29H132V31H4V29H3V27H1V5H3V3H4Z" fill="none" stroke="#51454e" stroke-width="1"/>
-<path d="M7 6H26V8H28V24H26V26H7V24H5V8H7Z" fill="#8ccbd0" fill-opacity=".18" stroke="#8ccbd0" stroke-width="1" shape-rendering="crispEdges"/>
-<text x="16.5" y="20" text-anchor="middle" fill="#8ccbd0" font-family="Consolas,monospace" font-size="11" font-weight="700">TW</text>
-<text x="35" y="20.3" fill="#ede7eb" font-family="Arial,sans-serif" font-size="12.6" font-weight="600">Tailwind CSS</text>
-<path d="M127 5H131V9" fill="none" stroke="#8ccbd0" opacity=".55" shape-rendering="crispEdges"/>
-</svg>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 32" width="150" height="32" role="img" aria-labelledby="title">
-<title id="title">AI / LLM tools</title>
-<path d="M4 0H146V2H148V4H150V28H148V30H146V32H4V30H2V28H0V4H2V2H4Z" fill="#141217"/>
-<path d="M4 1H146V3H147V5H149V27H147V29H146V31H4V29H3V27H1V5H3V3H4Z" fill="none" stroke="#51454e" stroke-width="1"/>
-<path d="M7 6H26V8H28V24H26V26H7V24H5V8H7Z" fill="#b8a0d7" fill-opacity=".18" stroke="#b8a0d7" stroke-width="1" shape-rendering="crispEdges"/>
-<text x="16.5" y="20" text-anchor="middle" fill="#b8a0d7" font-family="Consolas,monospace" font-size="11" font-weight="700">AI</text>
-<text x="35" y="20.3" fill="#ede7eb" font-family="Arial,sans-serif" font-size="12.6" font-weight="600">AI / LLM tools</text>
-<path d="M141 5H145V9" fill="none" stroke="#b8a0d7" opacity=".55" shape-rendering="crispEdges"/>
-</svg>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 32" width="122" height="32" role="img" aria-labelledby="title">
-<title id="title">TypeScript</title>
-<path d="M4 0H118V2H120V4H122V28H120V30H118V32H4V30H2V28H0V4H2V2H4Z" fill="#141217"/>
-<path d="M4 1H118V3H119V5H121V27H119V29H118V31H4V29H3V27H1V5H3V3H4Z" fill="none" stroke="#51454e" stroke-width="1"/>
-<path d="M7 6H26V8H28V24H26V26H7V24H5V8H7Z" fill="#83a9cb" fill-opacity=".18" stroke="#83a9cb" stroke-width="1" shape-rendering="crispEdges"/>
-<text x="16.5" y="20" text-anchor="middle" fill="#83a9cb" font-family="Consolas,monospace" font-size="11" font-weight="700">TS</text>
-<text x="35" y="20.3" fill="#ede7eb" font-family="Arial,sans-serif" font-size="12.6" font-weight="600">TypeScript</text>
-<path d="M113 5H117V9" fill="none" stroke="#83a9cb" opacity=".55" shape-rendering="crispEdges"/>
-</svg>
