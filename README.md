@@ -61,6 +61,16 @@ A native iOS companion and keyboard extension with offline typing suggestions, o
 
 [Explore iOS AI Keyboard](https://github.com/Rivalic/ios-ai-keyboard) &nbsp; / &nbsp; [Beta IPA - requires re-signing](https://github.com/Rivalic/ios-ai-keyboard/releases/tag/v1.1.0-beta.2).
 
+### [AEGIS](https://github.com/Rivalic/aegis)
+
+<a href="https://github.com/Rivalic/aegis"><img src="./assets/project-aegis.svg" alt="AEGIS / Public repository readiness. Original chrome shield and evidence illustration." width="100%"></a>
+
+**Developer tools | JavaScript / Node.js / GitHub REST API**
+
+A public-repository readiness workbench. Explicit read-only GitHub API lookups surface metadata and filename indicators with evidence, uncertainty and a manual review checklist. No token, source-code scan or security score. Includes 37 automated tests and real public API verification.
+
+[Explore AEGIS](https://github.com/Rivalic/aegis) &nbsp; / &nbsp; Public REST API integration.
+
 ## Tech stack
 
 <p>
