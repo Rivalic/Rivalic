@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-labelledby="title desc">
+<title id="title">ARGOS / LOCAL LOG TRIAGE</title><desc id="desc">Featured project card. JavaScript / Node.js. Original symbolic illustration, not a screenshot.</desc>
+<defs>
+<linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111114"/><stop offset=".71" stop-color="#070708"/><stop offset="1" stop-color="#1e0912"/></linearGradient>
+<radialGradient id="ambient"><stop stop-color="#ef5677" stop-opacity=".16"/><stop offset=".75" stop-color="#1e0912" stop-opacity=".08"/><stop offset="1" stop-color="#070708" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#bfb8be"/><stop offset="1" stop-color="#eee9ed"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#212024"/><stop offset="1" stop-color="#100f12"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+<clipPath id="outer"><rect x="1" y="1" width="1078" height="248" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#outer)"><rect x="1" y="1" width="1078" height="248" rx="16" fill="url(#background)"/><rect x="574" y="2" width="506" height="246" fill="url(#grid)"/><ellipse cx="860" cy="128" rx="264" ry="161" fill="url(#ambient)"/>
+<path d="M590 19v212M602 19v212" stroke="#ef5677" stroke-opacity=".16" stroke-dasharray="2 7"/><path d="M22 46V22h24M1034 22h24v24M22 204v24h24M1034 228h24v-24" fill="none" stroke="#b2a6aa" stroke-opacity=".36"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f8f5f7">
+<rect x="46" y="35" width="7" height="7" rx="2" fill="#ef5677"/><text x="65" y="43" font-family="Consolas,monospace" font-size="12" letter-spacing="1.7" fill="#d7a4b1">FEATURED PROJECT / LOCAL LOG TRIAGE</text>
+<text x="43" y="111" font-weight="700" font-size="49" letter-spacing="-2.3" fill="url(#metal)">ARGOS<tspan fill="#ef5677">.</tspan></text>
+<text x="47" y="145" font-size="19" fill="#c6bdc5">JavaScript / Node.js</text>
+<rect x="46" y="180" width="171" height="34" rx="6" fill="#171419" stroke="#ef5677" stroke-opacity=".53"/><circle cx="59" cy="197" r="3.5" fill="#ef5677"/><text x="71" y="201" font-family="Consolas,monospace" font-size="12" letter-spacing="1" fill="#e1d6de">LOCAL DEMO</text>
+</g>
+<g transform="translate(840 125)">
+<circle r="103" fill="none" stroke="#e44b69" stroke-opacity=".31"/><circle r="91" fill="none" stroke="#de5971" stroke-opacity=".44" stroke-dasharray="1 7"/><circle r="73" fill="none" stroke="#cd778f" stroke-opacity=".19"/>
+<path d="M-94-55 0-109l94 54V55L0 109-94 55Z" stroke="#a17e89" stroke-opacity=".38" fill="none"/><path d="M-84 0Q-42-56 0-56T84 0Q42 56 0 56T-84 0Z" fill="#1a1016" stroke="url(#metal)" stroke-width="2.5"/><circle r="34" fill="#3c1422" stroke="#f05a78" stroke-width="1.5"/><circle r="24" stroke="#d6647e" stroke-dasharray="1 5" fill="none"/><path d="M-35 0h12m46 0h12M0-35v12m0 46v12" stroke="#f487a1" stroke-width="1.5"/><circle r="8" fill="#f5a4b8"/><circle r="2.3" fill="#fff"/>
+<path d="M-177 39h32l13-28 13 53 17-37h19M84 27h17l14-14 12 26 11-40 15 38h28" stroke="#ca536d" stroke-width="1.5" fill="none" opacity=".76"/>
+<g fill="#d7a2a8"><circle cx="-105" cy="-68" r="3"/><circle cx="105" cy="-68" r="3"/><circle cx="-103" cy="68" r="3"/><circle cx="103" cy="68" r="3"/></g>
+</g>
+</g><rect x="1" y="1" width="1078" height="248" rx="16" fill="none" stroke="#3a343a" stroke-width="2"/>
+</svg>

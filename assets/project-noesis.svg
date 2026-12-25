@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-labelledby="title desc">
+<title id="title">NOESIS / PDF STUDY WORKBENCH</title><desc id="desc">Featured project card. PDF.js / JavaScript. Original symbolic illustration, not a screenshot.</desc>
+<defs>
+<linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111114"/><stop offset=".71" stop-color="#070708"/><stop offset="1" stop-color="#171222"/></linearGradient>
+<radialGradient id="ambient"><stop stop-color="#c8b1fa" stop-opacity=".16"/><stop offset=".75" stop-color="#171222" stop-opacity=".08"/><stop offset="1" stop-color="#070708" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#bfb8be"/><stop offset="1" stop-color="#eee9ed"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#212024"/><stop offset="1" stop-color="#100f12"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+<clipPath id="outer"><rect x="1" y="1" width="1078" height="248" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#outer)"><rect x="1" y="1" width="1078" height="248" rx="16" fill="url(#background)"/><rect x="574" y="2" width="506" height="246" fill="url(#grid)"/><ellipse cx="860" cy="128" rx="264" ry="161" fill="url(#ambient)"/>
+<path d="M590 19v212M602 19v212" stroke="#c8b1fa" stroke-opacity=".16" stroke-dasharray="2 7"/><path d="M22 46V22h24M1034 22h24v24M22 204v24h24M1034 228h24v-24" fill="none" stroke="#b2a6aa" stroke-opacity=".36"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f8f5f7">
+<rect x="46" y="35" width="7" height="7" rx="2" fill="#c8b1fa"/><text x="65" y="43" font-family="Consolas,monospace" font-size="12" letter-spacing="1.7" fill="#c7b2e4">FEATURED PROJECT / PDF STUDY WORKBENCH</text>
+<text x="43" y="111" font-weight="700" font-size="49" letter-spacing="-2.3" fill="url(#metal)">NOESIS<tspan fill="#c8b1fa">.</tspan></text>
+<text x="47" y="145" font-size="19" fill="#c6bdc5">PDF.js / JavaScript</text>
+<rect x="46" y="180" width="171" height="34" rx="6" fill="#171419" stroke="#c8b1fa" stroke-opacity=".53"/><circle cx="59" cy="197" r="3.5" fill="#c8b1fa"/><text x="71" y="201" font-family="Consolas,monospace" font-size="12" letter-spacing="1" fill="#e1d6de">LOCAL STUDY TOOL</text>
+</g>
+<g transform="translate(840 125)">
+<circle r="104" fill="none" stroke="#b8a1ee" stroke-opacity=".35"/><circle r="91" fill="none" stroke="#c7b5f3" stroke-opacity=".45" stroke-dasharray="1 7"/>
+<path d="M-93-54 0-108l93 54V54L0 108-93 54Z" stroke="#a497bb" stroke-opacity=".32" fill="none"/>
+<path d="M0-76 42-50 0-24-42-50Z" fill="#27213b" stroke="#d7c7ff" stroke-width="1.8"/><path d="M0-76v52M-42-50h84" stroke="#a992e5" stroke-width=".9" fill="none"/><circle cy="-50" r="3.5" fill="#ede3ff"/>
+<path d="M-94-25Q-34-30 0 4Q34-30 94-25V44Q33 44 0 77Q-33 44-94 44Z" fill="url(#panel)" stroke="url(#metal)" stroke-width="2.4"/><path d="M0 4v73" stroke="#d9c6ff" stroke-width="2"/>
+<g stroke="#b8a3e7" stroke-width="1.5" fill="none" opacity=".85"><path d="M-80-10q41 3 67 25m-67-11q41 3 67 25m-67-11q41 3 67 25M80-10q-41 3-67 25m67-11q-41 3-67 25m67-11q-41 3-67 25"/></g>
+<path d="M-174-44h28l20 20h27M99 60h27l20-20h28" stroke="#ac94e1" stroke-width="1.5" fill="none" stroke-opacity=".6"/>
+<g fill="#c5adfa"><circle cx="-105" cy="-62" r="3"/><circle cx="105" cy="-62" r="3"/><circle cx="-103" cy="62" r="3"/><circle cx="103" cy="62" r="3"/></g>
+</g>
+</g><rect x="1" y="1" width="1078" height="248" rx="16" fill="none" stroke="#3a343a" stroke-width="2"/>
+</svg>

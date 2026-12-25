@@ -15,6 +15,40 @@ I'm **Ayan (@Rivalic)**, a cybersecurity learner and software enthusiast. I enjo
 | **AI & automation** | **Design** |
 | Exploring model-powered tools, workflows and useful automation | Interface design, readable systems and visual storytelling |
 
+## Featured projects
+
+A focused collection of practical projects across defensive security, learning and native software.
+
+### [ARGOS](https://github.com/Rivalic/argos)
+
+<a href="https://github.com/Rivalic/argos"><img src="./assets/project-argos.svg" alt="ARGOS / Local log triage. Original guardian-eye and activity-chart illustration." width="100%"></a>
+
+**Defensive security | JavaScript / Node.js**
+
+A local security-monitoring lab for importing structured events, applying configurable detection rules and investigating alert evidence. Includes a fictional training dataset, working dashboard and 27 automated tests.
+
+[Explore ARGOS](https://github.com/Rivalic/argos) &nbsp; / &nbsp; Local demonstration.
+
+### [NOESIS](https://github.com/Rivalic/noesis)
+
+<a href="https://github.com/Rivalic/noesis"><img src="./assets/project-noesis.svg" alt="NOESIS / PDF study workbench. Original open-book and prism illustration." width="100%"></a>
+
+**Learning tools | JavaScript / PDF.js**
+
+A source-cited study workspace for PDF import, reading aids, examples, quizzes, flashcards and study planning. Optional local Ollama assistance requires explicit per-excerpt consent. Includes a real demo PDF and 46 automated tests.
+
+[Explore NOESIS](https://github.com/Rivalic/noesis) &nbsp; / &nbsp; Local-first study tool.
+
+### [iOS AI Keyboard](https://github.com/Rivalic/ios-ai-keyboard)
+
+<a href="https://github.com/Rivalic/ios-ai-keyboard"><img src="./assets/project-ios-keyboard.svg" alt="iOS AI Keyboard / Native writing tool. Original keyboard and rewrite-control illustration, not a device screenshot." width="100%"></a>
+
+**Native software | Swift / SwiftUI / UIKit**
+
+A native iOS companion and keyboard extension with offline typing suggestions, optional self-hosted AI rewriting in six modes, and proposal preview before editing.
+
+[Explore iOS AI Keyboard](https://github.com/Rivalic/ios-ai-keyboard) &nbsp; / &nbsp; [Beta IPA - requires re-signing](https://github.com/Rivalic/ios-ai-keyboard/releases/tag/v1.1.0-beta.2).
+
 ## Tech stack
 
 <div align="center">
@@ -29,39 +63,6 @@ I'm **Ayan (@Rivalic)**, a cybersecurity learner and software enthusiast. I enjo
 | **Design** | Figma, UI/UX, design systems, visual storytelling |
 | **Mobile** | Swift and iOS development (prototyping and learning) |
 | **Systems & research** | Git, GitHub, Linux, defensive security learning in authorized environments |
-
-
-## Selected projects
-
-### [NOESIS](https://github.com/Rivalic/noesis)
-
-<div align="center">
-  <a href="https://github.com/Rivalic/noesis"><img src="https://raw.githubusercontent.com/Rivalic/noesis/main/assets/noesis-banner.svg" alt="NOESIS ? original academic study-workbench illustration" width="100%"></a>
-</div>
-
-**JavaScript ? PDF.js ? Learning tools ? Local-first**
-
-A source-cited PDF study workspace with Simplify, Give an example, Test me, flashcards, search and study planning. Default reading aids are deterministic; optional local Ollama provides model-generated assistance only after explicit per-excerpt consent. Includes a real PDF import demo, browser screenshots and 46 passing automated tests.
-
-### [ARGOS](https://github.com/Rivalic/argos)
-
-<div align="center">
-  <a href="https://github.com/Rivalic/argos"><img src="https://raw.githubusercontent.com/Rivalic/argos/main/assets/argos-banner.svg" alt="ARGOS ? original guardian-inspired mark for defensive log triage" width="100%"></a>
-</div>
-
-**JavaScript ? Node.js ? Defensive security ? Local-only**
-
-An original defensive log-monitoring lab named for the watchful guardian of Greek mythology. Import structured NDJSON, configure deterministic detection rules, filter alerts and inspect event evidence locally. Includes a fictional training dataset, real dashboard screenshots and 27 automated tests.
-
-### [iOS AI Keyboard](https://github.com/Rivalic/ios-ai-keyboard)
-
-<div align="center">
-  <a href="https://github.com/Rivalic/ios-ai-keyboard"><img src="https://raw.githubusercontent.com/Rivalic/ios-ai-keyboard/main/assets/keyboard-preview.svg" alt="Original iOS AI Keyboard interface illustration, not a screenshot" width="100%"></a>
-</div>
-
-**Swift ? SwiftUI ? UIKit ? iOS development**
-
-A native iOS keyboard with local typing assistance, optional self-hosted AI rewriting in six modes, and a proposal preview before editing. The [development beta release](https://github.com/Rivalic/ios-ai-keyboard/releases/tag/v1.1.0-beta.2) includes an audited device IPA that requires re-signing.
 
 ---
 
