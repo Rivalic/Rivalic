@@ -33,6 +33,16 @@ I'm **Ayan (@Rivalic)**, a cybersecurity learner and software enthusiast. I enjo
 
 ## Selected projects
 
+### [iOS AI Keyboard](https://github.com/Rivalic/ios-ai-keyboard)
+
+<div align="center">
+  <a href="https://github.com/Rivalic/ios-ai-keyboard"><img src="https://raw.githubusercontent.com/Rivalic/ios-ai-keyboard/main/assets/keyboard-preview.svg" alt="Original iOS AI Keyboard interface illustration, not a screenshot" width="100%"></a>
+</div>
+
+**Swift ? SwiftUI ? UIKit ? iOS development**
+
+A native iOS keyboard with local typing assistance, optional self-hosted AI rewriting in six modes, and a proposal preview before editing. The [development beta release](https://github.com/Rivalic/ios-ai-keyboard/releases/tag/v1.1.0-beta.2) includes an audited device IPA that requires re-signing.
+
 ### [Password Strength Analyser](https://github.com/Rivalic/password-strength-analyser)
 
 **Python  Streamlit  Plotly**
