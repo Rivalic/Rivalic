@@ -1,7 +1,14 @@
 <div align="center">
-  <img src="./assets/rivalic-header.svg" alt="Ayan / @Rivalic - cybersecurity learning, AI, software, automation and design" width="100%">
+  <img src="./assets/rivalic-hero-v2.svg" alt="Ayan / @Rivalic - cybersecurity learning, AI, software, automation and design" width="100%">
   <img src="./assets/focus-typing.svg" alt="Focus: cybersecurity learner; AI and software enthusiast; automation, UI and design" width="100%">
 </div>
+
+## About
+
+<img src="./assets/about-dossier.svg" alt="Build. Understand. Refine. If it exists, it can be understood. Ayan: cybersecurity student and AI/software enthusiast. Focus: authorized defensive security, software engineering, AI and automation, design and storytelling." width="100%">
+
+<details>
+<summary><strong>Read my introduction and areas of focus</strong></summary>
 
 ## Build. Understand. Refine.
 
@@ -17,6 +24,8 @@ I learn by experimenting and building things I find useful. I care about both th
 - **Software Engineering**: Building practical scripts, applications, and tools whenever a problem calls for one.
 - **AI & Automation**: Exploring AI and LLM systems, creating useful automations and more efficient workflows.
 - **Design & Storytelling**: Crafting distinct UI/UX experiences around each brand's identity, with a design that tells its story.
+
+</details>
 
 ## Featured projects
 
