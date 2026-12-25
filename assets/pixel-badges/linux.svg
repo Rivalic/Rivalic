@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 32" width="86" height="32" role="img" aria-labelledby="title">
+<title id="title">Linux</title>
+<path d="M4 0H82V2H84V4H86V28H84V30H82V32H4V30H2V28H0V4H2V2H4Z" fill="#141217"/>
+<path d="M4 1H82V3H83V5H85V27H83V29H82V31H4V29H3V27H1V5H3V3H4Z" fill="none" stroke="#51454e" stroke-width="1"/>
+<path d="M7 6H26V8H28V24H26V26H7V24H5V8H7Z" fill="#c9af7d" fill-opacity=".18" stroke="#c9af7d" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="16.5" y="20" text-anchor="middle" fill="#c9af7d" font-family="Consolas,monospace" font-size="11" font-weight="700">LX</text>
+<text x="35" y="20.3" fill="#ede7eb" font-family="Arial,sans-serif" font-size="12.6" font-weight="600">Linux</text>
+<path d="M77 5H81V9" fill="none" stroke="#c9af7d" opacity=".55" shape-rendering="crispEdges"/>
+</svg>

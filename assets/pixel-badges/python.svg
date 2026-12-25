@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93 32" width="93" height="32" role="img" aria-labelledby="title">
+<title id="title">Python</title>
+<path d="M4 0H89V2H91V4H93V28H91V30H89V32H4V30H2V28H0V4H2V2H4Z" fill="#141217"/>
+<path d="M4 1H89V3H90V5H92V27H90V29H89V31H4V29H3V27H1V5H3V3H4Z" fill="none" stroke="#51454e" stroke-width="1"/>
+<path d="M7 6H26V8H28V24H26V26H7V24H5V8H7Z" fill="#83b7ad" fill-opacity=".18" stroke="#83b7ad" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="16.5" y="20" text-anchor="middle" fill="#83b7ad" font-family="Consolas,monospace" font-size="11" font-weight="700">PY</text>
+<text x="35" y="20.3" fill="#ede7eb" font-family="Arial,sans-serif" font-size="12.6" font-weight="600">Python</text>
+<path d="M84 5H88V9" fill="none" stroke="#83b7ad" opacity=".55" shape-rendering="crispEdges"/>
+</svg>
