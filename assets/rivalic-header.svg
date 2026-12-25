@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="358" viewBox="0 0 1200 358" role="img" aria-labelledby="title desc">
-<title id="title">RIVALIC / N-VEM</title>
-<desc id="desc">Original cinematic black and crimson technical banner. A metallic R monogram is framed by subtle moving orbital energy lines and a silver Rivalic wordmark. Cybersecurity learning, AI, software, automation and design.</desc>
+<title id="title">AYAN / @RIVALIC</title>
+<desc id="desc">Original cinematic black and crimson technical banner. A metallic A monogram is framed by subtle moving orbital energy lines and a silver Ayan wordmark. Cybersecurity learning, AI, software, automation and design.</desc>
 <defs>
  <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#050609"/><stop offset=".52" stop-color="#0A0B0F"/><stop offset="1" stop-color="#11070D"/></linearGradient>
  <radialGradient id="energy"><stop stop-color="#B5173C" stop-opacity=".44"/><stop offset=".38" stop-color="#6D0B24" stop-opacity=".24"/><stop offset="1" stop-color="#380510" stop-opacity="0"/></radialGradient>
@@ -13,9 +13,9 @@
  <linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#EE3154" stop-opacity="0"/><stop offset=".38" stop-color="#EE3154" stop-opacity=".62"/><stop offset=".68" stop-color="#EE3154" stop-opacity=".42"/><stop offset="1" stop-color="#EE3154" stop-opacity="0"/></linearGradient>
  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#BBC9D7" stroke-opacity=".055" stroke-width="1" fill="none"/><circle cx="0" cy="0" r=".8" fill="#B9C6D1" fill-opacity=".16"/></pattern>
  <clipPath id="frame"><rect width="1200" height="358" rx="14"/></clipPath>
- <clipPath id="nameClip"><text x="48" y="166" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="103" letter-spacing="-4.1">RIVALIC</text></clipPath>
- <path id="rshape" d="M0 17 17 0H141L194 55 141 109H105L194 197H132L52 116V197H0ZM52 42V68H126L142 55 127 42Z" fill-rule="evenodd"/>
- <clipPath id="monogramClip"><use href="#rshape" xlink:href="#rshape" transform="translate(838 78)"/></clipPath>
+ <clipPath id="nameClip"><text x="48" y="166" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="116" letter-spacing="-4.5">AYAN</text></clipPath>
+ <path id="ashape" d="M0 197 73 0H129L205 197H149L132 149H70L53 197ZM84 110H118L101 59Z" fill-rule="evenodd"/>
+ <clipPath id="monogramClip"><use href="#ashape" xlink:href="#ashape" transform="translate(838 78)"/></clipPath>
 </defs>
 <style>
  .grid-drift{opacity:.75}
@@ -76,27 +76,27 @@
  <g fill="#EE3154"><circle class="node-a" cx="784" cy="113" r="3.4"/><circle class="node-b" cx="1083" cy="241" r="3.4"/></g>
  <g stroke="#A7B3C0" stroke-opacity=".56" stroke-width="1.2" fill="none"><path d="M796 72h52 M796 72v42 M1072 72h-52 M1072 72v42 M796 287h52 M796 287v-42 M1072 287h-52 M1072 287v-42"/></g>
  <g transform="translate(838 78)">
-  <use href="#rshape" xlink:href="#rshape" transform="translate(10 11)" fill="url(#extrude)" stroke="#687582" stroke-opacity=".46"/>
-  <use href="#rshape" xlink:href="#rshape" fill="url(#chrome)" stroke="#E4EAEF" stroke-width=".8"/>
-  <path d="M0 17 17 0H141L194 55 141 109" fill="none" stroke="#F9FDFF" stroke-opacity=".89" stroke-width="2"/>
-  <path d="M0 17V197L15 180V27Z" fill="#202731" fill-opacity=".61"/>
-  <path d="M105 109 194 197H132L52 116V103L70 117 140 181H176L105 109Z" fill="url(#redChrome)" stroke="#D92D50" stroke-width=".7"/>
-  <path d="M52 42H127L142 55 126 68H52" fill="none" stroke="#ECF5FA" stroke-opacity=".64" stroke-width="1.2"/>
+  <use href="#ashape" xlink:href="#ashape" transform="translate(10 11)" fill="url(#extrude)" stroke="#687582" stroke-opacity=".46"/>
+  <use href="#ashape" xlink:href="#ashape" fill="url(#chrome)" stroke="#E4EAEF" stroke-width=".8"/>
+  <path d="M0 197 73 0H129L205 197" fill="none" stroke="#F9FDFF" stroke-opacity=".89" stroke-width="2"/>
+  <path d="M0 197 73 0H86L17 186Z" fill="#202731" fill-opacity=".61"/>
+  <path d="M132 149H147L164 186H199L205 197H149Z" fill="url(#redChrome)" stroke="#D92D50" stroke-width=".7"/>
+  <path d="M84 110 101 59 118 110" fill="none" stroke="#ECF5FA" stroke-opacity=".64" stroke-width="1.2"/>
  </g>
  <g clip-path="url(#monogramClip)"><rect class="sweep-chrome" x="800" y="65" width="84" height="225" fill="url(#shine)" transform="skewX(-11)"/></g>
  <rect class="scanline" x="716" y="0" width="2" height="358" fill="url(#scan)"/>
  <g font-family="Consolas, Menlo, monospace" font-size="11.8" letter-spacing="1.8" fill="#AEBCC9">
   <text x="42" y="36">PERSONAL INDEX</text>
-  <text x="1158" y="36" text-anchor="end">RIVALIC / N-VEM</text>
+  <text x="1158" y="36" text-anchor="end">AYAN / @RIVALIC</text>
   <text x="42" y="330">SECURITY LEARNING / AUTHORIZED LABS</text>
   <text x="1158" y="330" text-anchor="end">BUILD / ANALYZE / REFINE</text>
  </g>
  <path d="M42 49H1158M42 305H1158" stroke="#A1AEBB" stroke-opacity=".23" stroke-width="1"/>
- <rect x="49" y="80" width="41" height="3" rx="1.5" fill="#EE3154"/>
- <text x="48" y="166" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="103" letter-spacing="-4.1" fill="url(#word)">RIVALIC</text>
+ <rect x="49" y="70" width="41" height="3" rx="1.5" fill="#EE3154"/>
+ <text x="48" y="166" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="116" letter-spacing="-4.5" fill="url(#word)">AYAN</text>
  <g clip-path="url(#nameClip)"><rect class="sweep-name" x="0" y="69" width="92" height="112" fill="url(#shine)" transform="skewX(-14)"/></g>
- <g fill="#EE5A76" font-family="Consolas, Menlo, monospace" font-size="17" font-weight="600" letter-spacing="4"><text x="52" y="199">N - V E M</text></g>
- <text x="51" y="241" font-family="Arial, Helena, sans-serif" font-weight="500" font-size="23" fill="#E1E7ED">Understand the system. Build the better version.</text>
+ <g fill="#EE5A76" font-family="Consolas, Menlo, monospace" font-size="17" font-weight="600" letter-spacing="4"><text x="52" y="199">@RIVALIC</text></g>
+ <text x="51" y="241" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="23" fill="#E1E7ED">Understand the system. Build the better version.</text>
  <text x="52" y="270" font-family="Consolas, Menlo, monospace" font-size="13.8" letter-spacing="1.1" fill="#AAB8C5">CYBERSECURITY / AI / SOFTWARE / AUTOMATION / DESIGN</text>
 </g>
 <rect x=".5" y=".5" width="1199" height="357" rx="13.5" fill="none" stroke="#697581" stroke-opacity=".44"/>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 462" width="1200" height="462" role="img" aria-labelledby="title desc">
-<title id="title">Rivalic technology stack</title>
+<title id="title">Ayan technology stack</title>
 <desc id="desc">Six groups of tools I use or explore: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS; Node.js, Python, MongoDB, Streamlit and Plotly; AI and language model tools, scripting and automation; Figma, UI/UX and design systems; Swift and iOS prototyping; Git, GitHub, Linux and security learning.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050609"/><stop offset="1" stop-color="#10080D"/></linearGradient>
@@ -14,7 +14,7 @@
 <path d="M30 88H1170" stroke="#4C525D"/>
 <rect x="31" y="30" width="5" height="40" rx="2" fill="#EE3154"/>
 <text x="50" y="63" font-family="Arial,Helvetica,sans-serif" font-weight="750" font-size="37" letter-spacing="-1.4" fill="#EDF2F5">TECH STACK</text>
-<text x="1170" y="42" text-anchor="end" font-family="Consolas,monospace" font-size="12" letter-spacing="1.7" fill="#EE5A76">RIVALIC / TOOLKIT</text>
+<text x="1170" y="42" text-anchor="end" font-family="Consolas,monospace" font-size="12" letter-spacing="1.7" fill="#EE5A76">AYAN / TOOLKIT</text>
 <text x="1170" y="65" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#A9B4C0">Tools I use and explore</text>
 <g font-family="Arial,Helvetica,sans-serif" fill="#D1D9E2">
  <!-- FRONT END -->

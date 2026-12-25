@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./assets/rivalic-header.svg" alt="Rivalic / N-vem - cybersecurity learning, AI, software, automation and design" width="100%">
+  <img src="./assets/rivalic-header.svg" alt="Ayan / @Rivalic - cybersecurity learning, AI, software, automation and design" width="100%">
   <img src="./assets/focus-typing.svg" alt="Focus: cybersecurity learner; AI and software enthusiast; automation, UI and design" width="100%">
 </div>
 
 ## Build. Understand. Refine.
 
-I'm **Rivalic / N-vem**, a cybersecurity learner and software enthusiast. I enjoy taking systems apart to understand how they work, exploring new technologies, and building useful tools when I see a need. I bring the same curiosity to intelligent automation and visual design.
+I'm **Ayan (@Rivalic)**, a cybersecurity learner and software enthusiast. I enjoy taking systems apart to understand how they work, exploring new technologies, and building useful tools when I see a need. I bring the same curiosity to intelligent automation and visual design.
 
 ### Areas of focus
 
