@@ -1,0 +1,146 @@
+{
+  "attribution": "../ICON-ATTRIBUTION.md",
+  "source_manifest": "../manifest.json",
+  "icons": [
+    {
+      "filename": "html5.svg",
+      "source": "../html5.svg",
+      "source_sha256": "99bc65aeb46a42db4045aec79a1dd06b7b00c3ad6863ab04e58df52aaf0734dc",
+      "compact_sha256": "282b772f1e148c605a925d9d7fe196159f6fa6d1cb3bb17bf492ff79438f5625",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "css.svg",
+      "source": "../css.svg",
+      "source_sha256": "ce5bcf9e81d643b1d9a4383a34c56a6a7125f4307687ffff9f2d6ca7233585d0",
+      "compact_sha256": "9e25730898b682ff178cc1df24c096ffbf4e36022b9cdb4d3350b50da5ffb760",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "javascript.svg",
+      "source": "../javascript.svg",
+      "source_sha256": "d8f3598f382dad212c724e2bb4966351e72a6762797d6e74aa438009711e1219",
+      "compact_sha256": "56d6e0ada109fde1febc8ece8bff4d1534e88350eb21e29fb98927768083dad7",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "typescript.svg",
+      "source": "../typescript.svg",
+      "source_sha256": "916830fa8252d8ecd38c9d276e59ea8a1edb1d10f494700b0555018c1c622c4a",
+      "compact_sha256": "4c061b979648f35a0504b8d658bc13ea863cddcf7c6265c9148f8ef4656cc579",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "python.svg",
+      "source": "../python.svg",
+      "source_sha256": "7d20164583ba1364019e170e19201ebf09058ee37a6265f96aff2de519c08402",
+      "compact_sha256": "c097647b0d35cf6a3ff3b28d53c817d76eefaf80e3bbed8f5f0b14a0b9fbe920",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "react.svg",
+      "source": "../react.svg",
+      "source_sha256": "28d09136ef64b162006fd4961fef0fcccebe62f4b229865084c59656cd341d9c",
+      "compact_sha256": "5e8d6d209282679f414315aae3cbffdb744eca0dde1150cf01908753281b3559",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "nextdotjs.svg",
+      "source": "../nextdotjs.svg",
+      "source_sha256": "ed98ac113c7931b12588ff4d032dcd3f1438ab281b1a9ddf0749cc04efa9ee07",
+      "compact_sha256": "9242be3b7fd517117aeaf44264cc4b95ce67f8ae53719c71e8d047f40163f094",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "tailwindcss.svg",
+      "source": "../tailwindcss.svg",
+      "source_sha256": "09169f20f110d48568667931804be2ae02ac7e038668746658f873c536683239",
+      "compact_sha256": "b5404d8416c1b1a805d976bacc7b2e83978c84cba656198d2b53f693bf97d201",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "nodedotjs.svg",
+      "source": "../nodedotjs.svg",
+      "source_sha256": "61d132ed6bf31a639766efcbcc1a94dcb72e8c7d1193dc38f2f1ed2e0fe110e7",
+      "compact_sha256": "23468795c831dd5b08f9be1b0e7851c1baf3e1ce02e9501bb79ccb34e70969d1",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "mongodb.svg",
+      "source": "../mongodb.svg",
+      "source_sha256": "a4d1448eb84d8dbd6c844d92daf27e129a2d78014bc2dce803e3f5bd5dc9bb09",
+      "compact_sha256": "d5ada985cac4cafe323e880d8b3b9585ba282c0edd0ac939e9f315d3334346e5",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "streamlit.svg",
+      "source": "../streamlit.svg",
+      "source_sha256": "66570f05db41305b2045c6d0810f1d1453029b3d6a3f0939a5ac3779c31a454b",
+      "compact_sha256": "ac6d67b0a6e041182f10f096792ac4ab61fc78720aba6b9bd02827087fb30382",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "plotly.svg",
+      "source": "../plotly.svg",
+      "source_sha256": "647f3dd334dd7087b683af7337149d0b438f4e71016e4397ca83b94cb1ed6c54",
+      "compact_sha256": "a08e24091524884e2216b7a52c9d7a3e25679109a1baa07d15892fa2e0f1fbf9",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "figma.svg",
+      "source": "../figma.svg",
+      "source_sha256": "e0539a1b38663aba1e95f2b73da4a5b75eee09d79699b74d63b8c275071192f7",
+      "compact_sha256": "881ef0d334d17033c9c2d46cc71815579160aab86d30537001137dbc31d1ed0e",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "swift.svg",
+      "source": "../swift.svg",
+      "source_sha256": "f1952040f15bc0902e5dea62134aff03c9cbcbdf48d11f99fbb9f45ff8c6efbb",
+      "compact_sha256": "e52190329268991d43acd973929ee473f159d8836b89446b79342c385ba61841",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "ios.svg",
+      "source": "../ios.svg",
+      "source_sha256": "f4639730205018651f2c1c4b8fafd788505e53b384185cb37d45691ca1bd86b2",
+      "compact_sha256": "279c64ae6d9ad66632f5ea17059510d35d9cf3656ce2bd9b53cfe64d3ddc0c57",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "git.svg",
+      "source": "../git.svg",
+      "source_sha256": "fec4dd78acb0fa6b51c4c2920415e3f460dd635dc030921409d2a4b6cdb3edcb",
+      "compact_sha256": "7e5b7e1c70f75a8f803449d2e6d72429a2217324ce7c9ab9a45011239e828608",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "github.svg",
+      "source": "../github.svg",
+      "source_sha256": "df5f58202f3456ff1beba63e3717e3f4193c1589bdf5c0ee9387d91261732d9b",
+      "compact_sha256": "0396f9b1cfc843c7a5e52f913bff215103e395d48e624576fb40754426c9bdce",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "linux.svg",
+      "source": "../linux.svg",
+      "source_sha256": "eca5fdb67c8686ac462ee0da64d77a12cfe9937aed04c53a531b77776049e767",
+      "compact_sha256": "3668c898693022d0b329113af0936af948d660a05d5890a918d36841ba02ca8c",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "ai-tools.svg",
+      "source": "../ai-tools.svg",
+      "source_sha256": "2e55c75899c898cff15e665adef1c66cc2668f18c0f0acd604803d1367d934f8",
+      "compact_sha256": "edf865fd8b3244cf32d960245293df0e17ec23838b0b512007a5cabad76bc980",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    },
+    {
+      "filename": "security-labs.svg",
+      "source": "../security-labs.svg",
+      "source_sha256": "41252d6465ca9e187e470613be70e442fb78742d7ce28353e6ff045102fe41f0",
+      "compact_sha256": "845fd28ff3a7286d75483134d6bea743cb27ba7ae352d8b781c3b9045b5c4148",
+      "drawing": "Original artwork retained byte-for-byte, repositioned in a square frame. Prior decorative label omitted; no mark cropped, recolored or distorted."
+    }
+  ]
+}

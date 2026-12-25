@@ -63,61 +63,28 @@ A native iOS companion and keyboard extension with offline typing suggestions, o
 
 ## Tech stack
 
-Tools I use and explore in personal projects and authorized learning environments.
-
-**Languages & web foundations**
-
 <p>
-  <img src="./assets/stack-icons/html5.svg" alt="HTML5" width="118" height="88">
-  <img src="./assets/stack-icons/css.svg" alt="CSS" width="118" height="88">
-  <img src="./assets/stack-icons/javascript.svg" alt="JavaScript" width="118" height="88">
-  <img src="./assets/stack-icons/typescript.svg" alt="TypeScript" width="118" height="88">
-  <img src="./assets/stack-icons/python.svg" alt="Python" width="118" height="88">
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="HTML5 - icon sources and licenses"><img src="./assets/stack-icons/compact/html5.svg" alt="HTML5" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="CSS - icon sources and licenses"><img src="./assets/stack-icons/compact/css.svg" alt="CSS" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="JavaScript - icon sources and licenses"><img src="./assets/stack-icons/compact/javascript.svg" alt="JavaScript" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="TypeScript - icon sources and licenses"><img src="./assets/stack-icons/compact/typescript.svg" alt="TypeScript" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Python - icon sources and licenses"><img src="./assets/stack-icons/compact/python.svg" alt="Python" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="React - icon sources and licenses"><img src="./assets/stack-icons/compact/react.svg" alt="React" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Next.js - icon sources and licenses"><img src="./assets/stack-icons/compact/nextdotjs.svg" alt="Next.js" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Tailwind CSS - icon sources and licenses"><img src="./assets/stack-icons/compact/tailwindcss.svg" alt="Tailwind CSS" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Node.js - icon sources and licenses"><img src="./assets/stack-icons/compact/nodedotjs.svg" alt="Node.js" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="MongoDB - icon sources and licenses"><img src="./assets/stack-icons/compact/mongodb.svg" alt="MongoDB" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Streamlit - icon sources and licenses"><img src="./assets/stack-icons/compact/streamlit.svg" alt="Streamlit" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Plotly - icon sources and licenses"><img src="./assets/stack-icons/compact/plotly.svg" alt="Plotly" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Figma - icon sources and licenses"><img src="./assets/stack-icons/compact/figma.svg" alt="Figma" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Swift - original generic symbol - icon sources and licenses"><img src="./assets/stack-icons/compact/swift.svg" alt="Swift - original generic symbol" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="iOS development - original generic symbol - icon sources and licenses"><img src="./assets/stack-icons/compact/ios.svg" alt="iOS development - original generic symbol" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Git - icon sources and licenses"><img src="./assets/stack-icons/compact/git.svg" alt="Git" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="GitHub - icon sources and licenses"><img src="./assets/stack-icons/compact/github.svg" alt="GitHub" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Linux - icon sources and licenses"><img src="./assets/stack-icons/compact/linux.svg" alt="Linux" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="AI / LLM tools - original generic symbol - icon sources and licenses"><img src="./assets/stack-icons/compact/ai-tools.svg" alt="AI / LLM tools - original generic symbol" width="38" height="38"></a>
+  <a href="./assets/stack-icons/ICON-ATTRIBUTION.md" title="Security labs - original generic symbol - icon sources and licenses"><img src="./assets/stack-icons/compact/security-labs.svg" alt="Security labs - original generic symbol" width="38" height="38"></a>
 </p>
-
-**Frontend**
-
-<p>
-  <img src="./assets/stack-icons/react.svg" alt="React" width="118" height="88">
-  <img src="./assets/stack-icons/nextdotjs.svg" alt="Next.js" width="118" height="88">
-  <img src="./assets/stack-icons/tailwindcss.svg" alt="Tailwind CSS" width="118" height="88">
-</p>
-
-**Backend & data**
-
-<p>
-  <img src="./assets/stack-icons/nodedotjs.svg" alt="Node.js" width="118" height="88">
-  <img src="./assets/stack-icons/mongodb.svg" alt="MongoDB" width="118" height="88">
-  <img src="./assets/stack-icons/streamlit.svg" alt="Streamlit" width="118" height="88">
-  <img src="./assets/stack-icons/plotly.svg" alt="Plotly" width="118" height="88">
-</p>
-
-**Design & mobile prototyping**
-
-<p>
-  <img src="./assets/stack-icons/figma.svg" alt="Figma" width="118" height="88">
-  <img src="./assets/stack-icons/swift.svg" alt="Swift - original generic symbol" width="118" height="88">
-  <img src="./assets/stack-icons/ios.svg" alt="iOS development - original generic symbol" width="118" height="88">
-</p>
-
-**Developer tools & systems**
-
-<p>
-  <img src="./assets/stack-icons/git.svg" alt="Git" width="118" height="88">
-  <img src="./assets/stack-icons/github.svg" alt="GitHub" width="118" height="88">
-  <img src="./assets/stack-icons/linux.svg" alt="Linux" width="118" height="88">
-</p>
-
-**AI, automation & defensive research**
-
-<p>
-  <img src="./assets/stack-icons/ai-tools.svg" alt="AI / LLM tools - original generic symbol" width="118" height="88">
-  <img src="./assets/stack-icons/security-labs.svg" alt="Security labs - original generic symbol" width="118" height="88">
-</p>
-
-I also explore UI/UX, design systems, visual storytelling, workflow automation, practical scripting, and defensive security in authorized environments. Swift/iOS development is a prototyping and learning area.
-
-<sub>Technology marks used for identification, not endorsement. [Icon sources and licenses](./assets/stack-icons/ICON-ATTRIBUTION.md).</sub>
 
 ---
 
