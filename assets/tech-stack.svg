@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 462" width="1200" height="462" role="img" aria-labelledby="title desc">
+<title id="title">Rivalic technology stack</title>
+<desc id="desc">Six groups of tools I use or explore: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS; Node.js, Python, MongoDB, Streamlit and Plotly; AI and language model tools, scripting and automation; Figma, UI/UX and design systems; Swift and iOS prototyping; Git, GitHub, Linux and security learning.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050609"/><stop offset="1" stop-color="#10080D"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#12151B"/><stop offset="1" stop-color="#090A0E"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#B4173B" stop-opacity=".24"/><stop offset="1" stop-color="#B4173B" stop-opacity="0"/></radialGradient>
+ <pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#C2CCD6" stroke-width="1" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="1200" height="462" rx="14" fill="url(#bg)"/>
+<rect width="1200" height="462" rx="14" fill="url(#g)"/>
+<ellipse cx="1102" cy="18" rx="350" ry="230" fill="url(#halo)"/>
+<rect x=".5" y=".5" width="1199" height="461" rx="13.5" fill="none" stroke="#777F88" stroke-opacity=".38"/>
+<path d="M30 88H1170" stroke="#4C525D"/>
+<rect x="31" y="30" width="5" height="40" rx="2" fill="#EE3154"/>
+<text x="50" y="63" font-family="Arial,Helvetica,sans-serif" font-weight="750" font-size="37" letter-spacing="-1.4" fill="#EDF2F5">TECH STACK</text>
+<text x="1170" y="42" text-anchor="end" font-family="Consolas,monospace" font-size="12" letter-spacing="1.7" fill="#EE5A76">RIVALIC / TOOLKIT</text>
+<text x="1170" y="65" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#A9B4C0">Tools I use and explore</text>
+<g font-family="Arial,Helvetica,sans-serif" fill="#D1D9E2">
+ <!-- FRONT END -->
+ <g transform="translate(30 109)">
+  <rect width="366" height="153" rx="9" fill="url(#card)" stroke="#424A55"/>
+  <path d="M10 0H95" stroke="#EE3154" stroke-width="2"/>
+  <g transform="translate(18 19)" fill="none" stroke="#EE5A76" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10 3-8 8 8 8M25 3l8 8-8 8M21 0l-7 22"/></g>
+  <text x="64" y="37" font-size="21" font-weight="700" letter-spacing=".2" fill="#F0F4F7">FRONT END</text>
+  <path d="M18 53H348" stroke="#363D47"/>
+  <text x="19" y="83" font-size="18" font-weight="550">HTML / CSS / JavaScript</text>
+  <text x="19" y="108" font-size="18">TypeScript / React / Next.js</text>
+  <text x="19" y="133" font-size="18">Tailwind CSS</text>
+ </g>
+ <!-- BACK END -->
+ <g transform="translate(417 109)">
+  <rect width="366" height="153" rx="9" fill="url(#card)" stroke="#424A55"/>
+  <path d="M10 0H95" stroke="#EE3154" stroke-width="2"/>
+  <g transform="translate(20 18)" fill="none" stroke="#EE5A76" stroke-width="1.7"><ellipse cx="15" cy="5" rx="14" ry="5"/><path d="M1 5V23c0 3 6 5 14 5s14-2 14-5V5M1 14c0 3 6 5 14 5s14-2 14-5"/></g>
+  <text x="64" y="37" font-size="21" font-weight="700" fill="#F0F4F7">BACK END + DATA</text>
+  <path d="M18 53H348" stroke="#363D47"/>
+  <text x="19" y="83" font-size="18">Node.js / Python</text>
+  <text x="19" y="108" font-size="18">MongoDB</text>
+  <text x="19" y="133" font-size="18">Streamlit / Plotly</text>
+ </g>
+ <!-- AI -->
+ <g transform="translate(804 109)">
+  <rect width="366" height="153" rx="9" fill="url(#card)" stroke="#424A55"/>
+  <path d="M10 0H95" stroke="#EE3154" stroke-width="2"/>
+  <g transform="translate(18 19)" stroke="#EE5A76" stroke-width="1.6" fill="none"><path d="M4 4 17 12 30 4M17 12V25M4 4V25M30 4V25M4 25 17 12 30 25"/><g fill="#0D1117"><circle cx="4" cy="4" r="3"/><circle cx="30" cy="4" r="3"/><circle cx="17" cy="12" r="3"/><circle cx="4" cy="25" r="3"/><circle cx="30" cy="25" r="3"/><circle cx="17" cy="25" r="3"/></g></g>
+  <text x="64" y="37" font-size="21" font-weight="700" fill="#F0F4F7">AI + AUTOMATION</text>
+  <path d="M18 53H348" stroke="#363D47"/>
+  <text x="19" y="83" font-size="18">AI / LLM tools</text>
+  <text x="19" y="108" font-size="18">Workflow automation</text>
+  <text x="19" y="133" font-size="18">Practical scripting</text>
+ </g>
+ <!-- DESIGN -->
+ <g transform="translate(30 281)">
+  <rect width="366" height="153" rx="9" fill="url(#card)" stroke="#424A55"/>
+  <path d="M10 0H95" stroke="#EE3154" stroke-width="2"/>
+  <g transform="translate(18 19)" fill="none" stroke="#EE5A76" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="2" width="28" height="24" rx="2"/><path d="M16 2V26M2 14H30M8 20l8-8 8 6"/><circle cx="23" cy="8" r="2" fill="#EE5A76"/></g>
+  <text x="64" y="37" font-size="21" font-weight="700" fill="#F0F4F7">DESIGN + UI/UX</text>
+  <path d="M18 53H348" stroke="#363D47"/>
+  <text x="19" y="83" font-size="18">Figma / UI &amp; UX</text>
+  <text x="19" y="108" font-size="18">Design systems</text>
+  <text x="19" y="133" font-size="18">Visual storytelling</text>
+ </g>
+ <!-- MOBILE -->
+ <g transform="translate(417 281)">
+  <rect width="366" height="153" rx="9" fill="url(#card)" stroke="#424A55"/>
+  <path d="M10 0H95" stroke="#EE3154" stroke-width="2"/>
+  <g transform="translate(21 15)" stroke="#EE5A76" stroke-width="1.7" fill="none" stroke-linejoin="round"><rect x="4" y="1" width="21" height="33" rx="4"/><path d="M10 5H19M11 29H18M8 12l4 4-4 4M21 12l-4 4 4 4"/></g>
+  <text x="64" y="37" font-size="21" font-weight="700" fill="#F0F4F7">MOBILE LAB</text>
+  <path d="M18 53H348" stroke="#363D47"/>
+  <text x="19" y="83" font-size="18">Swift / iOS</text>
+  <text x="19" y="108" font-size="18">Native app prototypes</text>
+  <text x="19" y="133" font-size="16" fill="#EE8094">Experimenting + learning</text>
+ </g>
+ <!-- SYSTEMS -->
+ <g transform="translate(804 281)">
+  <rect width="366" height="153" rx="9" fill="url(#card)" stroke="#424A55"/>
+  <path d="M10 0H95" stroke="#EE3154" stroke-width="2"/>
+  <g transform="translate(18 19)" fill="none" stroke="#EE5A76" stroke-width="1.7" stroke-linejoin="round"><rect x="1" y="3" width="34" height="24" rx="2"/><path d="m7 10 6 5-6 5M17 20h10"/></g>
+  <text x="64" y="37" font-size="21" font-weight="700" fill="#F0F4F7">SYSTEMS + RESEARCH</text>
+  <path d="M18 53H348" stroke="#363D47"/>
+  <text x="19" y="83" font-size="18">Git / GitHub / Linux</text>
+  <text x="19" y="108" font-size="18">Security fundamentals</text>
+  <text x="19" y="133" font-size="16" fill="#A9B4C0">Authorized learning labs</text>
+ </g>
+</g>
+</svg>

@@ -14,6 +14,22 @@ I'm **Rivalic / N-vem**, a cybersecurity learner and software enthusiast. I enjo
 | **AI & automation** | **Design** |
 | Exploring model-powered tools, workflows and useful automation | Interface design, readable systems and visual storytelling |
 
+## Tech stack
+
+<div align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech stack: front end, back end and data, AI and automation, design, mobile prototyping, and systems and security learning." width="100%">
+</div>
+
+| Area | Tools I use and explore |
+| :-- | :-- |
+| **Front end** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| **Back end & data** | Node.js, Python, MongoDB, Streamlit, Plotly |
+| **AI & automation** | AI/LLM tools, workflow automation, practical scripting |
+| **Design** | Figma, UI/UX, design systems, visual storytelling |
+| **Mobile** | Swift and iOS development (prototyping and learning) |
+| **Systems & research** | Git, GitHub, Linux, defensive security learning in authorized environments |
+
+
 ## Selected projects
 
 ### [Password Strength Analyser](https://github.com/Rivalic/password-strength-analyser)
