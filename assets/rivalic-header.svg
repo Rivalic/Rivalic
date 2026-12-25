@@ -1,50 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="title desc">
-<title id="title">Rivalic - N-VEM</title>
-<desc id="desc">An original black, crimson and silver technical editorial header for the anonymous cybersecurity, software and design profile.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="358" viewBox="0 0 1200 358" role="img" aria-labelledby="title desc">
+<title id="title">RIVALIC / N-VEM</title>
+<desc id="desc">Original cinematic black and crimson technical banner. A metallic R monogram is framed by subtle moving orbital energy lines and a silver Rivalic wordmark. Cybersecurity learning, AI, software, automation and design.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050609"/><stop offset=".55" stop-color="#0A0B10"/><stop offset="1" stop-color="#10080D"/></linearGradient>
- <radialGradient id="red"><stop stop-color="#A91335" stop-opacity=".36"/><stop offset="1" stop-color="#A91335" stop-opacity="0"/></radialGradient>
- <linearGradient id="metal" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#F8FBFC"/><stop offset=".22" stop-color="#A5AFB8"/><stop offset=".36" stop-color="#444B53"/><stop offset=".57" stop-color="#F5F7FA"/><stop offset=".71" stop-color="#777E89"/><stop offset="1" stop-color="#CBD2D8"/></linearGradient>
- <linearGradient id="redMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EE3154"/><stop offset=".6" stop-color="#AE153B"/><stop offset="1" stop-color="#450D27"/></linearGradient>
- <linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#B9C3CB"/></linearGradient>
- <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#B9C5D3" stroke-opacity=".065" stroke-width="1"/></pattern>
- <clipPath id="clip"><rect width="1200" height="350" rx="14"/></clipPath>
+ <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#050609"/><stop offset=".52" stop-color="#0A0B0F"/><stop offset="1" stop-color="#11070D"/></linearGradient>
+ <radialGradient id="energy"><stop stop-color="#B5173C" stop-opacity=".44"/><stop offset=".38" stop-color="#6D0B24" stop-opacity=".24"/><stop offset="1" stop-color="#380510" stop-opacity="0"/></radialGradient>
+ <radialGradient id="cool"><stop stop-color="#A4B7C8" stop-opacity=".13"/><stop offset="1" stop-color="#A4B7C8" stop-opacity="0"/></radialGradient>
+ <linearGradient id="word" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FBFDFF"/><stop offset=".54" stop-color="#D4DCE4"/><stop offset="1" stop-color="#9DABB7"/></linearGradient>
+ <linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#FCFDFF"/><stop offset=".17" stop-color="#B8C4CD"/><stop offset=".35" stop-color="#58616B"/><stop offset=".48" stop-color="#E5EDF3"/><stop offset=".62" stop-color="#B8C3CD"/><stop offset=".79" stop-color="#57616D"/><stop offset="1" stop-color="#EAEEF2"/></linearGradient>
+ <linearGradient id="extrude" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#424A55"/><stop offset=".6" stop-color="#161B23"/><stop offset="1" stop-color="#080A0F"/></linearGradient>
+ <linearGradient id="redChrome" x1="0%" y1="0%" x2="100%" y2="80%"><stop stop-color="#F84768"/><stop offset=".32" stop-color="#C52148"/><stop offset=".72" stop-color="#790F30"/><stop offset="1" stop-color="#31091D"/></linearGradient>
+ <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+ <linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#EE3154" stop-opacity="0"/><stop offset=".38" stop-color="#EE3154" stop-opacity=".62"/><stop offset=".68" stop-color="#EE3154" stop-opacity=".42"/><stop offset="1" stop-color="#EE3154" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#BBC9D7" stroke-opacity=".055" stroke-width="1" fill="none"/><circle cx="0" cy="0" r=".8" fill="#B9C6D1" fill-opacity=".16"/></pattern>
+ <clipPath id="frame"><rect width="1200" height="358" rx="14"/></clipPath>
+ <clipPath id="nameClip"><text x="48" y="166" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="103" letter-spacing="-4.1">RIVALIC</text></clipPath>
+ <path id="rshape" d="M0 17 17 0H141L194 55 141 109H105L194 197H132L52 116V197H0ZM52 42V68H126L142 55 127 42Z" fill-rule="evenodd"/>
+ <clipPath id="monogramClip"><use href="#rshape" xlink:href="#rshape" transform="translate(838 78)"/></clipPath>
 </defs>
-<g clip-path="url(#clip)">
- <rect width="1200" height="350" fill="url(#bg)"/>
- <rect width="1200" height="350" fill="url(#grid)"/>
- <ellipse cx="985" cy="186" rx="350" ry="300" fill="url(#red)"/>
- <path d="M-80 298C230 38 400 434 755 96S1110 157 1290-92" fill="none" stroke="#78818D" stroke-opacity=".18"/>
- <path d="M-40 308C260 60 427 414 763 113S1113 151 1269-70" fill="none" stroke="#B1BCC6" stroke-opacity=".10"/>
- <path d="M-23 327C291 87 438 437 780 132S1111 192 1260-46" fill="none" stroke="#EE3154" stroke-opacity=".27"/>
- <g stroke="#A9B4C0" stroke-width="1" opacity=".28" fill="none">
-  <circle cx="933" cy="175" r="123" stroke-dasharray="2 6"/>
-  <circle cx="933" cy="175" r="152" stroke-opacity=".42"/>
-  <ellipse cx="933" cy="175" rx="184" ry="83" transform="rotate(-24 933 175)"/>
-  <ellipse cx="933" cy="175" rx="179" ry="68" transform="rotate(29 933 175)"/>
-  <path d="M750 175H1116M933 13V337M797 60 1068 290M791 290 1075 60"/>
+<style>
+ .grid-drift{opacity:.75}
+ .energy-pulse{opacity:.79}
+ .orb-a,.orb-b,.orb-c,.track-glint{fill:none;stroke-linecap:round}
+ .orb-a{stroke-dasharray:95 905;stroke-dashoffset:70}
+ .orb-b{stroke-dasharray:55 945;stroke-dashoffset:-430}
+ .orb-c{stroke-dasharray:46 954;stroke-dashoffset:-100}
+ .track-glint{stroke-dasharray:52 948;stroke-dashoffset:-250}
+ .sweep-name,.sweep-chrome{opacity:0}
+ .scanline{opacity:.07}
+ .node-a,.node-b{opacity:.67}
+ @media (prefers-reduced-motion: no-preference){
+  .grid-drift{animation:gridDrift 18s linear infinite}
+  .energy-pulse{animation:energyPulse 9s ease-in-out infinite}
+  .orb-a{animation:orbitA 14s linear infinite}
+  .orb-b{animation:orbitB 19s linear infinite}
+  .orb-c{animation:orbitC 22s linear infinite}
+  .track-glint{animation:trackGlint 17s linear infinite}
+  .sweep-name{animation:nameSweep 9s ease-in-out infinite}
+  .sweep-chrome{animation:chromeSweep 11s ease-in-out infinite}
+  .scanline{animation:scanLine 13s ease-in-out infinite}
+  .node-a{animation:nodePulse 7s ease-in-out infinite}
+  .node-b{animation:nodePulse 7s 2s ease-in-out infinite}
+ }
+ @media (prefers-reduced-motion: reduce){*{animation:none!important}.sweep-name,.sweep-chrome{opacity:0}}
+ @keyframes gridDrift{from{transform:translate(0,0)}to{transform:translate(28px,28px)}}
+ @keyframes energyPulse{0%,100%{opacity:.67}50%{opacity:1}}
+ @keyframes orbitA{from{stroke-dashoffset:70}to{stroke-dashoffset:-930}}
+ @keyframes orbitB{from{stroke-dashoffset:-430}to{stroke-dashoffset:570}}
+ @keyframes orbitC{from{stroke-dashoffset:-100}to{stroke-dashoffset:-1100}}
+ @keyframes trackGlint{from{stroke-dashoffset:-250}to{stroke-dashoffset:-1250}}
+ @keyframes nameSweep{0%,12%{transform:translateX(-230px);opacity:0}19%{opacity:.35}34%{transform:translateX(680px);opacity:0}100%{transform:translateX(680px);opacity:0}}
+ @keyframes chromeSweep{0%,35%{transform:translateX(-180px);opacity:0}43%{opacity:.44}57%,100%{transform:translateX(330px);opacity:0}}
+ @keyframes scanLine{0%,14%{transform:translateX(0);opacity:0}28%{opacity:.32}58%{transform:translateX(430px);opacity:0}100%{transform:translateX(430px);opacity:0}}
+ @keyframes nodePulse{0%,100%{opacity:.55}50%{opacity:.95}}
+</style>
+<g clip-path="url(#frame)">
+ <rect width="1200" height="358" fill="url(#background)"/>
+ <rect class="grid-drift" x="-30" y="-30" width="1230" height="388" fill="url(#grid)"/>
+ <ellipse class="energy-pulse" cx="965" cy="184" rx="356" ry="283" fill="url(#energy)"/>
+ <ellipse cx="340" cy="95" rx="445" ry="260" fill="url(#cool)"/>
+ <path d="M-80 285 229 36H619L755 171H1052L1280-55" fill="none" stroke="#8794A1" stroke-opacity=".16" stroke-width="1"/>
+ <path d="M-72 320 261 69H602L741 212H1082L1270 12" fill="none" stroke="#A9B8C6" stroke-opacity=".08" stroke-width="1"/>
+ <path d="M584 82 732 233H1121L1240 111" fill="none" stroke="#B5173C" stroke-opacity=".25" stroke-width="1"/>
+ <g stroke="#9AA8B7" stroke-opacity=".20" fill="none" stroke-width="1">
+  <path d="M933 17V339M721 180H1146" stroke-dasharray="3 6"/>
+  <circle cx="933" cy="180" r="137" stroke-dasharray="1.5 6"/>
+  <circle cx="933" cy="180" r="156" stroke-opacity=".36"/>
+  <path d="M729 180C729 99 820 38 933 38S1137 99 1137 180 1046 322 933 322 729 261 729 180Z" transform="rotate(-22 933 180)"/>
+  <path d="M738 180C738 123 825 77 933 77S1128 123 1128 180 1041 283 933 283 738 237 738 180Z" transform="rotate(33 933 180)"/>
  </g>
- <g fill="#EE3154"><circle cx="783" cy="175" r="3"/><circle cx="1068" cy="105" r="3"/><circle cx="933" cy="298" r="3"/></g>
- <path d="M812 74h56 M812 74v56 M1054 74h-56 M1054 74v56 M812 278h56 M812 278v-56 M1054 278h-56 M1054 278v-56" stroke="#D3DCE2" stroke-opacity=".56" stroke-width="1.2" fill="none"/>
- <g transform="translate(824 68)">
-  <path d="M32 30H149L193 72L153 112H116L197 191H143L75 126V191H25V39Z" fill="#00080F" fill-opacity=".72" stroke="#828B96" stroke-opacity=".64" stroke-width="1.2"/>
-  <path d="M47 19H150L195 63L154 103H116L207 191H154L84 122V191H34V31Z" fill="url(#metal)" stroke="#E4EAF2" stroke-width=".8"/>
-  <path d="M84 57H135L151 72L134 89H84Z" fill="#0C1015" stroke="#313C45"/>
-  <path d="M34 31V191L51 176V42Z" fill="#1D232B" fill-opacity=".55"/>
-  <path d="M84 122L154 191H207L192 177H162L107 122Z" fill="url(#redMetal)" stroke="#D42E50" stroke-width=".8"/>
-  <path d="M47 19H150L195 63L154 103" fill="none" stroke="#FAFCFF" stroke-opacity=".84" stroke-width="2"/>
-  <path d="M84 57H135L151 72" fill="none" stroke="#E6F1F7" stroke-opacity=".72" stroke-width="1.2"/>
+ <path d="M729 180C729 99 820 38 933 38S1137 99 1137 180 1046 322 933 322 729 261 729 180Z" class="orb-a" pathLength="1000" transform="rotate(-22 933 180)" stroke="#EE3154" stroke-width="1.9" opacity=".9"/>
+ <path d="M738 180C738 123 825 77 933 77S1128 123 1128 180 1041 283 933 283 738 237 738 180Z" class="orb-b" pathLength="1000" transform="rotate(33 933 180)" stroke="#D9E2EB" stroke-width="1.55" opacity=".76"/>
+ <path d="M933 24A156 156 0 1 1 933 336 156 156 0 1 1 933 24" class="orb-c" pathLength="1000" stroke="#EE3154" stroke-width="2" opacity=".74"/>
+ <path d="M690 297 810 297 861 319H1097L1152 264" fill="none" stroke="#73818F" stroke-opacity=".35" stroke-width="1"/>
+ <path d="M690 297 810 297 861 319H1097L1152 264" class="track-glint" pathLength="1000" stroke="#E3EAF0" stroke-width="1.7" opacity=".8"/>
+ <g fill="#EE3154"><circle class="node-a" cx="784" cy="113" r="3.4"/><circle class="node-b" cx="1083" cy="241" r="3.4"/></g>
+ <g stroke="#A7B3C0" stroke-opacity=".56" stroke-width="1.2" fill="none"><path d="M796 72h52 M796 72v42 M1072 72h-52 M1072 72v42 M796 287h52 M796 287v-42 M1072 287h-52 M1072 287v-42"/></g>
+ <g transform="translate(838 78)">
+  <use href="#rshape" xlink:href="#rshape" transform="translate(10 11)" fill="url(#extrude)" stroke="#687582" stroke-opacity=".46"/>
+  <use href="#rshape" xlink:href="#rshape" fill="url(#chrome)" stroke="#E4EAEF" stroke-width=".8"/>
+  <path d="M0 17 17 0H141L194 55 141 109" fill="none" stroke="#F9FDFF" stroke-opacity=".89" stroke-width="2"/>
+  <path d="M0 17V197L15 180V27Z" fill="#202731" fill-opacity=".61"/>
+  <path d="M105 109 194 197H132L52 116V103L70 117 140 181H176L105 109Z" fill="url(#redChrome)" stroke="#D92D50" stroke-width=".7"/>
+  <path d="M52 42H127L142 55 126 68H52" fill="none" stroke="#ECF5FA" stroke-opacity=".64" stroke-width="1.2"/>
  </g>
- <g fill="#B9C4CE" font-family="Consolas, Menlo, monospace" font-size="11.5" letter-spacing="1.7">
-  <text x="42" y="35">PERSONAL INDEX</text><text x="1155" y="35" text-anchor="end">RIVALIC / N-VEM</text>
-  <text x="42" y="324">SECURITY LEARNING</text><text x="1155" y="324" text-anchor="end">CODE / CURIOSITY / DESIGN</text>
+ <g clip-path="url(#monogramClip)"><rect class="sweep-chrome" x="800" y="65" width="84" height="225" fill="url(#shine)" transform="skewX(-11)"/></g>
+ <rect class="scanline" x="716" y="0" width="2" height="358" fill="url(#scan)"/>
+ <g font-family="Consolas, Menlo, monospace" font-size="11.8" letter-spacing="1.8" fill="#AEBCC9">
+  <text x="42" y="36">PERSONAL INDEX</text>
+  <text x="1158" y="36" text-anchor="end">RIVALIC / N-VEM</text>
+  <text x="42" y="330">SECURITY LEARNING / AUTHORIZED LABS</text>
+  <text x="1158" y="330" text-anchor="end">BUILD / ANALYZE / REFINE</text>
  </g>
- <path d="M42 48H1158 M42 302H1158" stroke="#88939F" stroke-opacity=".20" stroke-width="1"/>
- <rect x="44" y="74" width="35" height="3" fill="#EE3154"/>
- <text x="43" y="153" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="94" letter-spacing="-4" fill="url(#t)">RIVALIC</text>
- <text x="47" y="188" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="600" letter-spacing="3.1" fill="#EE5A76">N - V E M</text>
- <text x="46" y="239" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing=".6" fill="#E1E7ED">Understand the system. Build the better version.</text>
- <text x="47" y="268" font-family="Consolas, Menlo, monospace" font-size="12.8" letter-spacing="1.3" fill="#A4B0BD">CYBERSECURITY  /  AI  /  SOFTWARE  /  AUTOMATION  /  DESIGN</text>
+ <path d="M42 49H1158M42 305H1158" stroke="#A1AEBB" stroke-opacity=".23" stroke-width="1"/>
+ <rect x="49" y="80" width="41" height="3" rx="1.5" fill="#EE3154"/>
+ <text x="48" y="166" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="103" letter-spacing="-4.1" fill="url(#word)">RIVALIC</text>
+ <g clip-path="url(#nameClip)"><rect class="sweep-name" x="0" y="69" width="92" height="112" fill="url(#shine)" transform="skewX(-14)"/></g>
+ <g fill="#EE5A76" font-family="Consolas, Menlo, monospace" font-size="17" font-weight="600" letter-spacing="4"><text x="52" y="199">N - V E M</text></g>
+ <text x="51" y="241" font-family="Arial, Helena, sans-serif" font-weight="500" font-size="23" fill="#E1E7ED">Understand the system. Build the better version.</text>
+ <text x="52" y="270" font-family="Consolas, Menlo, monospace" font-size="13.8" letter-spacing="1.1" fill="#AAB8C5">CYBERSECURITY / AI / SOFTWARE / AUTOMATION / DESIGN</text>
 </g>
-<rect x=".5" y=".5" width="1199" height="349" rx="13.5" fill="none" stroke="#69717B" stroke-opacity=".37"/>
+<rect x=".5" y=".5" width="1199" height="357" rx="13.5" fill="none" stroke="#697581" stroke-opacity=".44"/>
 </svg>

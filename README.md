@@ -1,5 +1,6 @@
 <div align="center">
   <img src="./assets/rivalic-header.svg" alt="Rivalic / N-vem - cybersecurity learning, AI, software, automation and design" width="100%">
+  <img src="./assets/focus-typing.svg" alt="Focus: cybersecurity learner; AI and software enthusiast; automation, UI and design" width="100%">
 </div>
 
 ## Build. Understand. Refine.
