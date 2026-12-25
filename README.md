@@ -33,6 +33,16 @@ I'm **Ayan (@Rivalic)**, a cybersecurity learner and software enthusiast. I enjo
 
 ## Selected projects
 
+### [NOESIS](https://github.com/Rivalic/noesis)
+
+<div align="center">
+  <a href="https://github.com/Rivalic/noesis"><img src="https://raw.githubusercontent.com/Rivalic/noesis/main/assets/noesis-banner.svg" alt="NOESIS ? original academic study-workbench illustration" width="100%"></a>
+</div>
+
+**JavaScript ? PDF.js ? Learning tools ? Local-first**
+
+A source-cited PDF study workspace with Simplify, Give an example, Test me, flashcards, search and study planning. Default reading aids are deterministic; optional local Ollama provides model-generated assistance only after explicit per-excerpt consent. Includes a real PDF import demo, browser screenshots and 46 passing automated tests.
+
 ### [ARGOS](https://github.com/Rivalic/argos)
 
 <div align="center">
