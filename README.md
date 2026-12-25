@@ -5,15 +5,18 @@
 
 ## Build. Understand. Refine.
 
-I'm **Ayan (@Rivalic)**, a cybersecurity learner and software enthusiast. I enjoy taking systems apart to understand how they work, exploring new technologies, and building useful tools when I see a need. I bring the same curiosity to intelligent automation and visual design.
+> If it exists, it can be understood.
+
+I'm **Ayan (@Rivalic)**, a cybersecurity student and AI/software enthusiast. I'm curious about what happens beneath the interface: how systems work, where their assumptions break, and how new technology can solve real problems.
+
+I learn by experimenting and building things I find useful. I care about both the engineering behind an experience and the story it tells.
 
 ### Areas of focus
 
-| **Security** | **Software** |
-| :-- | :-- |
-| Defensive research, security fundamentals and authorized lab experiments | Python, JavaScript, application development and practical scripting |
-| **AI & automation** | **Design** |
-| Exploring model-powered tools, workflows and useful automation | Interface design, readable systems and visual storytelling |
+- **Defensive Security**: Exploring authorized security research, reverse engineering, bug bounty learning, and security tools within scope.
+- **Software Engineering**: Building practical scripts, applications, and tools whenever a problem calls for one.
+- **AI & Automation**: Exploring AI and LLM systems, creating useful automations and more efficient workflows.
+- **Design & Storytelling**: Crafting distinct UI/UX experiences around each brand's identity, with a design that tells its story.
 
 ## Featured projects
 
