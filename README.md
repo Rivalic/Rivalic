@@ -51,18 +51,61 @@ A native iOS companion and keyboard extension with offline typing suggestions, o
 
 ## Tech stack
 
-<div align="center">
-  <img src="./assets/tech-stack.svg" alt="Tech stack: front end, back end and data, AI and automation, design, mobile prototyping, and systems and security learning." width="100%">
-</div>
+Tools I use and explore in personal projects and authorized learning environments.
 
-| Area | Tools I use and explore |
-| :-- | :-- |
-| **Front end** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
-| **Back end & data** | Node.js, Python, MongoDB, Streamlit, Plotly |
-| **AI & automation** | AI/LLM tools, workflow automation, practical scripting |
-| **Design** | Figma, UI/UX, design systems, visual storytelling |
-| **Mobile** | Swift and iOS development (prototyping and learning) |
-| **Systems & research** | Git, GitHub, Linux, defensive security learning in authorized environments |
+**Languages & web foundations**
+
+<p>
+  <img src="./assets/stack-icons/html5.svg" alt="HTML5" width="118" height="88">
+  <img src="./assets/stack-icons/css.svg" alt="CSS" width="118" height="88">
+  <img src="./assets/stack-icons/javascript.svg" alt="JavaScript" width="118" height="88">
+  <img src="./assets/stack-icons/typescript.svg" alt="TypeScript" width="118" height="88">
+  <img src="./assets/stack-icons/python.svg" alt="Python" width="118" height="88">
+</p>
+
+**Frontend**
+
+<p>
+  <img src="./assets/stack-icons/react.svg" alt="React" width="118" height="88">
+  <img src="./assets/stack-icons/nextdotjs.svg" alt="Next.js" width="118" height="88">
+  <img src="./assets/stack-icons/tailwindcss.svg" alt="Tailwind CSS" width="118" height="88">
+</p>
+
+**Backend & data**
+
+<p>
+  <img src="./assets/stack-icons/nodedotjs.svg" alt="Node.js" width="118" height="88">
+  <img src="./assets/stack-icons/mongodb.svg" alt="MongoDB" width="118" height="88">
+  <img src="./assets/stack-icons/streamlit.svg" alt="Streamlit" width="118" height="88">
+  <img src="./assets/stack-icons/plotly.svg" alt="Plotly" width="118" height="88">
+</p>
+
+**Design & mobile prototyping**
+
+<p>
+  <img src="./assets/stack-icons/figma.svg" alt="Figma" width="118" height="88">
+  <img src="./assets/stack-icons/swift.svg" alt="Swift - original generic symbol" width="118" height="88">
+  <img src="./assets/stack-icons/ios.svg" alt="iOS development - original generic symbol" width="118" height="88">
+</p>
+
+**Developer tools & systems**
+
+<p>
+  <img src="./assets/stack-icons/git.svg" alt="Git" width="118" height="88">
+  <img src="./assets/stack-icons/github.svg" alt="GitHub" width="118" height="88">
+  <img src="./assets/stack-icons/linux.svg" alt="Linux" width="118" height="88">
+</p>
+
+**AI, automation & defensive research**
+
+<p>
+  <img src="./assets/stack-icons/ai-tools.svg" alt="AI / LLM tools - original generic symbol" width="118" height="88">
+  <img src="./assets/stack-icons/security-labs.svg" alt="Security labs - original generic symbol" width="118" height="88">
+</p>
+
+I also explore UI/UX, design systems, visual storytelling, workflow automation, practical scripting, and defensive security in authorized environments. Swift/iOS development is a prototyping and learning area.
+
+<sub>Technology marks used for identification, not endorsement. [Icon sources and licenses](./assets/stack-icons/ICON-ATTRIBUTION.md).</sub>
 
 ---
 
