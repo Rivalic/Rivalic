@@ -33,6 +33,16 @@ I'm **Ayan (@Rivalic)**, a cybersecurity learner and software enthusiast. I enjo
 
 ## Selected projects
 
+### [ARGOS](https://github.com/Rivalic/argos)
+
+<div align="center">
+  <a href="https://github.com/Rivalic/argos"><img src="https://raw.githubusercontent.com/Rivalic/argos/main/assets/argos-banner.svg" alt="ARGOS ? original guardian-inspired mark for defensive log triage" width="100%"></a>
+</div>
+
+**JavaScript ? Node.js ? Defensive security ? Local-only**
+
+An original defensive log-monitoring lab named for the watchful guardian of Greek mythology. Import structured NDJSON, configure deterministic detection rules, filter alerts and inspect event evidence locally. Includes a fictional training dataset, real dashboard screenshots and 27 automated tests.
+
 ### [iOS AI Keyboard](https://github.com/Rivalic/ios-ai-keyboard)
 
 <div align="center">
